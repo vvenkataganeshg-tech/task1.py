@@ -7,10 +7,6 @@ while num>0:
     rem=num%10
     amg=amg+rem**digit
     num=num//10
-    print(num)
-    print(f'reminder:{rem}')
-print(f'amg number :{amg}')
-print(type(amg))
 if amg == num1:
     print('it is a amg number')
 else:
